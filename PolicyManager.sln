@@ -1,0 +1,33 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8A2F4D31-0B6E-4C1A-9E57-3B1D2C4E5F60}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9B3E5E42-1C7F-4D2B-8F68-4C2E3D5F6A71}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicyManager.Api", "src\PolicyManager.Api\PolicyManager.Api.csproj", "{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicyManager.Tests", "tests\PolicyManager.Tests\PolicyManager.Tests.csproj", "{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3C1A7B52-6D2E-4F8A-B913-5E6F7A8B9C01} = {8A2F4D31-0B6E-4C1A-9E57-3B1D2C4E5F60}
+		{4D2B8C63-7E3F-4A9B-C024-6F7A8B9C0D12} = {9B3E5E42-1C7F-4D2B-8F68-4C2E3D5F6A71}
+	EndGlobalSection
+EndGlobal
