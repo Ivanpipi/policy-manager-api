@@ -1,5 +1,7 @@
 # Policy Manager API
 
+[![CI](https://github.com/Ivanpipi/policy-manager-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ivanpipi/policy-manager-api/actions/workflows/ci.yml)
+
 REST API for managing insurance policies and claims, built with ASP.NET Core 8 and SQL Server.
 
 I worked for several years on insurance systems built with .NET Framework and ASP.NET MVC. This project is my way of
